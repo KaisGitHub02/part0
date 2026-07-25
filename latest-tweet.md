@@ -21,9 +21,9 @@ With available data, BTC sits around $64,491 and ETH near $1,883 — both modest
 
 ## A) MAIN POST FOR X (≤270 chars)
 
-Brent slipped below $96 after topping $100, while BTC ETFs bled $465M in two days—ending a week-long institutional buying streak.
-Why it matters: oil swings feed inflation/Fed odds; ETF outflows could cap BTC unless geopolitics flares again.
-Watch: Brent $100, BTC ETF flows Mon, FOMC Jul 29.
+BTC ETFs bled $465M in 2 days as Brent topped $100 then fell below $96—institutional bid cooled fast.
+Why it matters: oil feeds Fed/inflation odds; ETF outflows may cap BTC until Monday flows confirm direction.
+Watch: Brent $100, BTC ETF flows Mon, Jul 29 FOMC.
 
 ---
 
