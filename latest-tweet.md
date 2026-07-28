@@ -1,0 +1,34 @@
+# Trader Market Brief — Jul 28, 2026 16:00 UTC
+
+## Context
+
+With available data, BTC trades near **~$63,100–$63,785** (−2% to −2.7% 24h) on **FOMC Day 1** Tuesday. ETH hovers near **~$1,871–$1,912** (−0.7% to −4.4%; sources vary). South Korea's **Kospi triggered its 8th circuit breaker of 2026** at 10:13 a.m. local time after an **8.02%** intraday drop to 6,213.51 (Asia Business Daily); Yonhap later cited **−8.59%** intraday vs CoinDesk's **~10%** session slide—**contradictory % reports**. Spot BTC ETFs posted **−$11.64M** on Jul 27 (3rd consecutive outflow day); ETH ETFs **+$9.23M** (SoSoValue) vs **+$11.7M** (Farside)—**slight flow discrepancy**. Fed funds at **3.50%–3.75%**; CME FedWatch ~**62–68% hold / ~30–38% hike** (Growbeansprout 62.4%; Motley Fool 68.5/31.5; CBS 38% hike)—**contradictory odds**. U.S. Senate **shelved the CLARITY Act** for Russia sanctions bill; vote unlikely before next week (recess ~Aug 8). Jul 23–24 saw **~$465M+** BTC ETF outflows (Coinspeaker/FXStreet).
+
+**Sources:** CoinDesk, Fortune, crypto.news, TradingKey, Asia Business Daily, Yonhap, SoSoValue/Farside, WuBlockchain, Growbeansprout, Motley Fool, CBS News
+
+## A) MAIN POST FOR X
+
+BTC ~$63.2K into FOMC Day 1; CLARITY Act shelved, Kospi 8th circuit breaker hits.
+Why it matters: chip risk-off + ~30–38% July hike odds may tighten liquidity before Wed 2pm ET.
+Watch: $62.5K–$63K, IBIT flows, Fed tone.
+
+## B) ALTERNATIVE POST
+
+BTC ETFs bled $11.6M (day 3) while ETH ETFs saw +$9.2M—split institutional flows into FOMC.
+Does that divergence signal rotation, or just noise before Wed 2pm ET?
+
+## C) SHORT THREAD
+
+1/3 BTC slipped ~2.7% to ~$63.2K (CoinDesk) as South Korea's Kospi fell 8%+—its 8th 2026 circuit breaker. FOMC Day 1; rates at 3.50%–3.75%. Jul 27: BTC ETFs −$11.6M (3rd day); ETH ETFs +$9.2M. Senate shelved CLARITY Act.
+
+2/3 Macro stress often drags BTC with risk assets. FedWatch ~62–68% hold / ~30–38% hike (sources vary). Hawkish Fed could lift yields/DXY and weigh on BTC, ETH and alts into Wed 2pm ET.
+
+3/3 Bull: hold + softer tone → BTC $65.5K, ETH $1,950. Bear: hawkish surprise/Kospi spill → $62.5K, ETH $1,870. Confirm: Wed 2pm ET FOMC + daily ETF flows.
+
+## D) OPERATIONAL SUMMARY
+
+🟢 Risk bias: Cautious / risk-off
+⚠️ Main risk: Hawkish Fed surprise; Kospi chip selloff spill; contradictory FedWatch/Kospi % reports
+📊 Sensitive assets: BTC, ETH, DXY, U.S. 10Y, Kospi/Nasdaq, IBIT/ETHA
+👀 Catalysts: FOMC Wed 2pm ET; Warsh presser 2:30pm ET; Core PCE Thu; daily ETF flows; CLARITY Act timeline
+🧠 Confidence: Medium
